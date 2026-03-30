@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Love 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="page1" class="container">
+    <h1>Are you Dr. Meet Sharma? 💖</h1>
+    <button onclick="yesClick()">Yes 💕</button>
+    <button onclick="noClick()">No 😏</button>
+    <p id="noText"></p>
+</div>
+
+<div id="page2" class="container hidden">
+    <h1 class="title">Happy Birthday Love 🎂💖</h1>
+    <p>Click on each piece of the puzzle for surprise 🧩✨</p>
+
+    <div class="puzzle">
+        <!-- 9 pieces -->
+        <div class="piece" onclick="showMessage(0)"></div>
+        <div class="piece" onclick="showMessage(1)"></div>
+        <div class="piece" onclick="showMessage(2)"></div>
+        <div class="piece" onclick="showMessage(3)"></div>
+        <div class="piece" onclick="showMessage(4)"></div>
+        <div class="piece" onclick="showMessage(5)"></div>
+        <div class="piece" onclick="showMessage(6)"></div>
+        <div class="piece" onclick="showMessage(7)"></div>
+        <div class="piece" onclick="showMessage(8)"></div>
+    </div>
+
+    <div id="messageBox" class="hidden">
+        <p id="messageText"></p>
+        <button onclick="closeMessage()">Close ❌</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
